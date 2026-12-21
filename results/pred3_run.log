@@ -1,0 +1,121 @@
+Colony of 8 cells, 4 of each type. L 50, maturation 100, healthy loss 0.0025 cycles per cycle.
+[Calibration] done in 130 s. One cell type alone, 20000 cells:
+  alpha 7.81e-10: best lifetime 9712 cycles, cost 0.0203, cycles lost by a newborn before its first product 100
+  alpha 3.12e-09: best lifetime 5756 cycles, cost 0.0354, cycles lost by a newborn before its first product 100
+  alpha 6.25e-09: best lifetime 4500 cycles, cost 0.0466, cycles lost by a newborn before its first product 100
+  alpha 1.25e-08: best lifetime 3308 cycles, cost 0.0612, cycles lost by a newborn before its first product 100
+  alpha 5e-08: best lifetime 1901 cycles, cost 0.1061, cycles lost by a newborn before its first product 100
+  alpha 1e-07: best lifetime 1533 cycles, cost 0.1401, cycles lost by a newborn before its first product 100
+[Runs] 640 runs of 200 colonies on 6 workers.
+[Runs] done in 14.3 min.
+
+[Stage 1] Damage inside cells only. Local turnover against the best global interval.
+ Ageing rates 1 times apart. Local lifetimes [1901, 1901], predicted best global interval 1901.
+  local turnover                     predicted 0.1061   measured 0.1060 +/- 0.0000   gap -0.2%
+  global reset every 1141            predicted 0.1335   measured 0.1336 +/- 0.0000   gap +0.1%
+  global reset every 1521            predicted 0.1108   measured 0.1109 +/- 0.0000   gap +0.1%
+  global reset every 1901            predicted 0.1061   measured 0.1060 +/- 0.0000   gap -0.1%
+  global reset every 2376            predicted 0.1094   measured 0.1092 +/- 0.0000   gap -0.1%
+  global reset every 3042            predicted 0.1224   measured 0.1223 +/- 0.0000   gap -0.0%
+  saving of local over global: predicted +0.0%, measured +0.0% +/- 0.0%
+ Ageing rates 4 times apart. Local lifetimes [1901, 3308], predicted best global interval 2150.
+  local turnover                     predicted 0.0837   measured 0.0836 +/- 0.0000   gap -0.0%
+  global reset every 1290            predicted 0.1164   measured 0.1165 +/- 0.0000   gap +0.1%
+  global reset every 1720            predicted 0.0937   measured 0.0938 +/- 0.0000   gap +0.1%
+  global reset every 2150            predicted 0.0871   measured 0.0871 +/- 0.0000   gap -0.0%
+  global reset every 2688            predicted 0.0894   measured 0.0894 +/- 0.0000   gap +0.0%
+  global reset every 3440            predicted 0.0973   measured 0.0974 +/- 0.0000   gap +0.1%
+  saving of local over global: predicted +3.9%, measured +4.0% +/- 0.0%
+ Ageing rates 16 times apart. Local lifetimes [1901, 5756], predicted best global interval 2150.
+  local turnover                     predicted 0.0708   measured 0.0707 +/- 0.0000   gap -0.1%
+  global reset every 1290            predicted 0.1152   measured 0.1153 +/- 0.0000   gap +0.1%
+  global reset every 1720            predicted 0.0901   measured 0.0901 +/- 0.0000   gap +0.0%
+  global reset every 2150            predicted 0.0804   measured 0.0804 +/- 0.0000   gap +0.1%
+  global reset every 2688            predicted 0.0838   measured 0.0837 +/- 0.0000   gap -0.1%
+  global reset every 3440            predicted 0.0886   measured 0.0886 +/- 0.0000   gap +0.0%
+  saving of local over global: predicted +12.0%, measured +12.1% +/- 0.0%
+ Ageing rates 64 times apart. Local lifetimes [1901, 9712], predicted best global interval 2750.
+  local turnover                     predicted 0.0632   measured 0.0632 +/- 0.0000   gap -0.1%
+  global reset every 1650            predicted 0.0854   measured 0.0855 +/- 0.0000   gap +0.0%
+  global reset every 2200            predicted 0.0782   measured 0.0781 +/- 0.0000   gap -0.1%
+  global reset every 2750            predicted 0.0780   measured 0.0780 +/- 0.0000   gap +0.0%
+  global reset every 3438            predicted 0.0866   measured 0.0866 +/- 0.0000   gap -0.1%
+  global reset every 4400            predicted 0.0969   measured 0.0968 +/- 0.0000   gap -0.1%
+  saving of local over global: predicted +18.9%, measured +19.0% +/- 0.1%
+
+[Stage 2] Side effects, ageing rates 16 times apart.
+ Best global reset: predicted 0.0804, measured 0.0804 +/- 0.0000. Predicted crossover at q = 0.180.
+  q 0.00, lifetimes [1901, 5756]     predicted 0.0708   measured 0.0707 +/- 0.0000   gap -0.1%
+    local against global: predicted -12.0%, measured -12.1% +/- 0.0%. Winner local: match.
+  q 0.05, lifetimes [1901, 5756]     predicted 0.0737   measured 0.0735 +/- 0.0000   gap -0.2%
+    local against global: predicted -8.3%, measured -8.5% +/- 0.0%. Winner local: match.
+  q 0.10, lifetimes [2150, 6121]     predicted 0.0764   measured 0.0762 +/- 0.0000   gap -0.3%
+    local against global: predicted -4.9%, measured -5.3% +/- 0.0%. Winner local: match.
+  q 0.15, lifetimes [2150, 6510]     predicted 0.0791   measured 0.0788 +/- 0.0000   gap -0.4%
+    local against global: predicted -1.6%, measured -2.1% +/- 0.1%. Winner local: too close to call.
+  q 0.20, lifetimes [2150, 6510]     predicted 0.0817   measured 0.0812 +/- 0.0000   gap -0.5%
+    local against global: predicted +1.6%, measured +1.0% +/- 0.1%. Winner global: too close to call.
+  q 0.30, lifetimes [2217, 6510]     predicted 0.0868   measured 0.0862 +/- 0.0000   gap -0.7%
+    local against global: predicted +8.0%, measured +7.2% +/- 0.0%. Winner global: match.
+  q 0.40, lifetimes [2287, 6923]     predicted 0.0919   measured 0.0910 +/- 0.0000   gap -1.0%
+    local against global: predicted +14.3%, measured +13.1% +/- 0.1%. Winner global: match.
+  q 0.60, lifetimes [2508, 7362]     predicted 0.1012   measured 0.0997 +/- 0.0001   gap -1.5%
+    local against global: predicted +25.9%, measured +24.0% +/- 0.1%. Winner global: match.
+  q 1.00, lifetimes [2836, 8074]     predicted 0.1184   measured 0.1158 +/- 0.0001   gap -2.2%
+    local against global: predicted +47.3%, measured +44.0% +/- 0.1%. Winner global: match.
+
+[Stage 3] Link damage on. Local turnover plus a global reset every T (Equation 7).
+ Case: main. Local lifetimes [1901, 5756], cost of the parts 0.0708, predicted best T 48600.
+  T 14600                            predicted 0.2036   measured 0.2064 +/- 0.0000   gap +1.3%
+  T 24300                            predicted 0.1573   measured 0.1567 +/- 0.0000   gap -0.4%
+  T 34000                            predicted 0.1413   measured 0.1409 +/- 0.0000   gap -0.3%
+  T 41300                            predicted 0.1366   measured 0.1361 +/- 0.0000   gap -0.4%
+  T 48600                            predicted 0.1354   measured 0.1358 +/- 0.0000   gap +0.3%
+  T 58300                            predicted 0.1370   measured 0.1362 +/- 0.0000   gap -0.6%
+  T 72900                            predicted 0.1437   measured 0.1432 +/- 0.0000   gap -0.4%
+  T 97200                            predicted 0.1618   measured 0.1605 +/- 0.0000   gap -0.8%
+  T 145800                           predicted 0.2110   measured 0.2077 +/- 0.0000   gap -1.5%
+  lowest measured cost at T = 48600
+ Case: cells age twice as fast. Local lifetimes [1533, 4500], cost of the parts 0.0933, predicted best T 48300.
+  T 14600                            predicted 0.2231   measured 0.2247 +/- 0.0000   gap +0.7%
+  T 24300                            predicted 0.1779   measured 0.1773 +/- 0.0000   gap -0.3%
+  T 34000                            predicted 0.1624   measured 0.1625 +/- 0.0000   gap +0.1%
+  T 41300                            predicted 0.1579   measured 0.1570 +/- 0.0000   gap -0.6%
+  T 48600                            predicted 0.1568   measured 0.1564 +/- 0.0000   gap -0.3%
+  T 58300                            predicted 0.1585   measured 0.1572 +/- 0.0000   gap -0.8%
+  T 72900                            predicted 0.1653   measured 0.1638 +/- 0.0000   gap -0.9%
+  T 97200                            predicted 0.1832   measured 0.1812 +/- 0.0000   gap -1.1%
+  T 145800                           predicted 0.2321   measured 0.2273 +/- 0.0000   gap -2.0%
+  lowest measured cost at T = 48600
+ Case: link damage levels off. Local lifetimes [1901, 5756], cost of the parts 0.0708, predicted best T none: the cost still falls at the longest T.
+  T 14600                            predicted 0.2036   measured 0.2064 +/- 0.0000   gap +1.4%
+  T 24300                            predicted 0.1551   measured 0.1545 +/- 0.0000   gap -0.3%
+  T 34000                            predicted 0.1342   measured 0.1340 +/- 0.0000   gap -0.1%
+  T 41300                            predicted 0.1250   measured 0.1247 +/- 0.0000   gap -0.3%
+  T 48600                            predicted 0.1185   measured 0.1193 +/- 0.0000   gap +0.6%
+  T 58300                            predicted 0.1125   measured 0.1122 +/- 0.0000   gap -0.2%
+  T 72900                            predicted 0.1064   measured 0.1068 +/- 0.0000   gap +0.4%
+  T 97200                            predicted 0.1003   measured 0.1005 +/- 0.0000   gap +0.2%
+  T 145800                           predicted 0.0942   measured 0.0940 +/- 0.0000   gap -0.2%
+  lowest measured cost at T = 145800
+ Global resets alone, no local turnover:
+  global reset every 5760            predicted 0.4094   measured 0.4079 +/- 0.0000   gap -0.4%
+  global reset every 7680            predicted 0.3567   measured 0.3548 +/- 0.0000   gap -0.5%
+  global reset every 9600            predicted 0.3448   measured 0.3427 +/- 0.0001   gap -0.6%
+  global reset every 12000           predicted 0.3550   measured 0.3527 +/- 0.0000   gap -0.6%
+  global reset every 15360           predicted 0.3853   measured 0.3825 +/- 0.0000   gap -0.7%
+ Two levels at T = 48600: 0.1358 +/- 0.0000. Best global alone: 0.3427 +/- 0.0001. Local turnover with a global reset only every 145800: 0.2077 +/- 0.0000.
+
+[Claims]
+  Holds: 1 costs within 10%
+  Holds: 1 saving is zero for like cells and grows as predicted
+  Holds: 2 costs within 10%
+  Holds: 2 winner as predicted at every q that is not too close
+  Holds: 3 Equation 7 within 10% at every T
+  Holds: 3 lowest cost at or next to the predicted best T
+  Holds: 3 two levels beat global alone and local alone
+  Holds: 3 faster cell ageing leaves the best T in place
+  Holds: 3 no global reset pays when link damage levels off
+  Largest gap between measured and predicted cost: stage 1 0.2%, stage 2 2.2%, stage 3 main case 1.5%.
+
+Wrote results/pred3_results.json, results/pred3_plot.pdf, results/pred3_plot.png. Total 14.3 min.

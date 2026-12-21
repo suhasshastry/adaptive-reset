@@ -1,0 +1,14 @@
+# Local environment
+.venv/
+.python-version
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# MNIST, downloaded by the scripts on first run
+data/
+
+# Kept locally, not part of the public repo
+paper/
+private/

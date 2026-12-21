@@ -1,0 +1,6 @@
+# Versions used for the saved runs (Python 3.10.12, CUDA build of torch).
+torch==2.14.1
+numpy==2.2.6
+matplotlib==3.10.9
+# Only make_schematic.py needs scipy.
+scipy

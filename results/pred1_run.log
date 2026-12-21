@@ -1,0 +1,70 @@
+device=cuda  workers=6  seeds=10  ages=400  FLOPs per training step=1.82e+08
+  [A: no reset] 1/10 streams, 234s
+  [A: no reset] 2/10 streams, 236s
+  [A: no reset] 3/10 streams, 237s
+  [A: no reset] 4/10 streams, 238s
+  [A: no reset] 5/10 streams, 239s
+  [A: no reset] 6/10 streams, 239s
+  [A: no reset] 7/10 streams, 434s
+  [A: no reset] 8/10 streams, 434s
+  [A: no reset] 9/10 streams, 438s
+  [A: no reset] 10/10 streams, 440s
+
+[Phase A] no reset, 10 seeds x 400 tasks. Missed target: 0.0% of tasks. FLOPs in units of 10^9.
+  cost of a task: fresh network   157.15 | baseline (healthy, fully trained)    41.22 | last 10 tasks   111.73
+  P(a) is cheapest at age 14. Early learning cost inside P:   224.09 = 5.4 baseline tasks
+  C_R of a full reset (build only): 1.18e+05 FLOPs
+  best interval: Equation 5 gives 55; lowest point of the predicted curve is 55 at    47.46 per task
+  naive rule P(tau) = C_R/tau gives 1; applied once P rises it gives 22
+  never resetting over 400 tasks:    77.37 per task (63% above the best)
+  [B and C: resets] 21/210 streams, 592s
+  [B and C: resets] 42/210 streams, 908s
+  [B and C: resets] 63/210 streams, 1264s
+  [B and C: resets] 84/210 streams, 1751s
+  [B and C: resets] 105/210 streams, 2331s
+  [B and C: resets] 126/210 streams, 2688s
+  [B and C: resets] 147/210 streams, 2984s
+  [B and C: resets] 168/210 streams, 3353s
+  [B and C: resets] 189/210 streams, 3706s
+  [B and C: resets] 210/210 streams, 4018s
+
+[Phase B] full reset. Missed target: 0.0% of tasks
+   tau  tasks  predicted  measured      sem     gap   within tol
+     1    240     157.15    157.13     0.17   -0.0%   yes
+     5    240      79.36     79.88     0.09   +0.7%   yes
+    10    240      62.37     62.96     0.09   +0.9%   yes
+    20    240      52.38     52.94     0.11   +1.1%   yes
+    22    242      51.33     51.83     0.08   +1.0%   yes
+    30    240      49.16     49.79     0.16   +1.3%   yes
+    50    250      47.57     47.97     0.07   +0.8%   yes
+    55    275      47.46     47.71     0.12   +0.5%   yes
+    80    240      48.63     48.57     0.08   -0.1%   yes
+   120    240      51.62     51.63     0.15   +0.0%   yes
+   200    400      58.93     58.67     0.14   -0.4%   yes
+  Claim 1: 11 of 11 intervals are within 5% of the predicted curve.
+  Claim 2 (naive rule): Equation 5 interval 55 costs    47.71; interval 1 costs   157.13. Equation 5 wins (+528.3 standard errors).
+  Claim 2 (naive rule, once P rises): Equation 5 interval 55 costs    47.71; interval 22 costs    51.83. Equation 5 wins (+28.4 standard errors).
+
+[Phase C] distilled reset. Missed target: 0.0% of tasks
+  budget 100 steps: C_R =    24.22 | early learning cost inside P =   173.34 (full reset:   224.09)
+     tau  cycles  measured      sem  predicted from longest   gap   drift per cycle
+      10      23     59.89     0.07                  59.85  +0.1%            -0.0%
+      20      11     51.74     0.09                  51.83  -0.2%            -0.0%
+      30       7     49.21     0.14                  49.24  -0.1%            +0.1%
+      50       4     47.97     0.14                  47.85  +0.3%            -0.1%
+      80       3     48.49     0.17                      -      -            +0.1%
+     best measured interval: 50 at    47.97 per task
+  budget 400 steps: C_R =    96.90 | early learning cost inside P =   125.86 (full reset:   224.09)
+     tau  cycles  measured      sem  predicted from longest   gap   drift per cycle
+      10      23     63.86     0.10                  62.50  +2.2%            +0.0%
+      20      11     53.34     0.09                  52.88  +0.9%            -0.0%
+      30       7     49.77     0.10                  49.69  +0.2%            -0.0%
+      50       4     48.10     0.16                  47.90  +0.4%            -0.1%
+      80       3     48.61     0.17                      -      -            -0.6%
+     best measured interval: 50 at    48.10 per task
+  Claim 3: the cheaper budget (C_R    24.22) has a best interval of 50, the same as the dearer budget's 50 (C_R    96.90).
+           Cheaper distillation also transfers less, so early learning cost changes too.
+  A drift near zero means a distilled reset restores the network each time.
+  A positive drift means it does not, and Equation 3 does not apply to it.
+
+Done in 74.3 min. Saved pred1_results.json and pred1_plot.pdf/.png

@@ -1,0 +1,28 @@
+=== Stage 1: mutations off ===
+  Calibration: C_R = 501 cycles (mature, then make one offspring). A young mature organism loses 1.79% of its cycles to copy errors.
+  Extra loss P(t): 5.7% of cycles at age 2000, 29.9% at age 6000.
+  Predicted best age limit (Equation 5): 4292 cycles, losing 18.64% of cycles.
+   age limit  predicted  measured     sem     gap   within tol   lost copy at death
+        500    100.27%   100.46%   0.04%   +0.2%      yes        0.20%
+       1000     50.29%    51.35%   0.04%   +2.1%      yes        1.02%
+       1500     34.21%    35.77%   0.03%   +4.6%      yes        1.48%
+       2000     26.69%    28.40%   0.05%   +6.4%      yes        1.67%
+       2500     22.69%    24.37%   0.05%   +7.4%      yes        1.67%
+       3000     20.45%    21.98%   0.02%   +7.5%      yes        1.50%
+       4000     18.72%    20.00%   0.04%   +6.8%      yes        1.16%
+       5000     18.92%    20.00%   0.06%   +5.7%      yes        0.91%
+       6000     20.15%    21.10%   0.03%   +4.7%      yes        0.72%
+  Claim 1: 9 of 9 age limits are within 10% of the prediction.
+  Claim 2: the lowest measured loss is at 4000 (20.00%). The tested limit nearest the predicted best (4292) is 4000 (20.00%). They agree within noise.
+  The measured loss includes the copy that is unfinished at death. Equation 3 has no such term.
+
+=== Stage 2: mutations on ===
+   imposed limit   evolved r    sem   best r by search   C_R: before -> after   ageing rate: before -> after   best limit: before -> after
+          2100        0.67   0.02            0.65         501 ->    370       1.50e-08 ->  3.33e-08          4292 -> 2850
+          4300        1.22   0.05            1.20         501 ->    588       1.50e-08 ->  1.02e-08          4292 -> 5339
+          8600        2.15   0.04            2.10         501 ->    962       1.50e-08 ->  3.24e-09          4292 -> beyond 9000
+  Repair rises with the imposed age limit: 0.67, 1.22, 2.15. A longer allowed life selects for more repair.
+  After evolution the best age limit moves. An age limit set for the first organisms
+  is no longer the best one for their descendants.
+
+Done in 350s. Saved pred2_gen800_results.json and pred2_gen800_plot.pdf/.png
