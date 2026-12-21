@@ -12,3 +12,23 @@ data/
 # Kept locally, not part of the public repo
 paper/
 private/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+# Run logs of the experiments are kept
+!results/*_run.log
