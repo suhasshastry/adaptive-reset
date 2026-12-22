@@ -27,8 +27,8 @@ def main():
     img = x[int((y == a.digit).nonzero()[0])]             # the first example of the digit
     gen = torch.Generator().manual_seed(a.seed)
     perms = [torch.randperm(784, generator=gen) for _ in range(2)]
-    panels = [("Original image", img), ("As the network sees it in one task", img[perms[0]]),
-              ("As the network sees it in the next task", img[perms[1]])]
+    panels = [("Original image", img), ("Task 1: pixels shuffled one way", img[perms[0]]),
+              ("Task 2: same pixels, shuffled another way", img[perms[1]])]
 
     fig, axes = plt.subplots(1, 3, figsize=(10, 2.6))
     for ax, (title, v) in zip(axes, panels):
