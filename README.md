@@ -75,6 +75,7 @@ Run times on one RTX 2070 with 8 CPU cores: about 3 minutes for `prediction2.py`
 | `RESULTS.md` | The results report |
 | `scripts/prediction1.py`, `prediction2.py`, `prediction3.py` | The experiments |
 | `scripts/make_schematic.py` | Draws the schematic figure of the paper from its equations. Uses no data. |
+| `scripts/make_task_example.py`, `results/task_example.*` | Draws one MNIST digit as it is and under the pixel permutations of two tasks, for the Test 1 figure |
 | `results/pred*_run.log` | Printed output of each full run |
 | `results/pred*_results.json` | Raw numbers of each run |
 | `results/pred*_plot.pdf`, `results/pred*_plot.png` | Plots of each run |
